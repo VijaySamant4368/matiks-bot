@@ -3,7 +3,7 @@ name: Daily Matiks
 on:
   schedule:
     # This static cron will automatically update after every run!
-    - cron: "49 0 * * *"
+    - cron: "42 5 * * *"
   workflow_dispatch:
 
 permissions:
